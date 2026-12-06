@@ -1,5 +1,5 @@
 
-## 1.0.7
+## 1.1.0
 
 ### Avatars always have color and a name placeholder
 - **Initials while loading**: added `AvatarContent`, which shows the initials of `text` while a network/asset/file image is loading, and also when it fails to load. Applied to `Avatar`, `Profile` (with and without border) and `MultiPlatform` (web).
