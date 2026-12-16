@@ -1,3 +1,16 @@
+## 1.2.0
+
+### **Dependency Update: `material_ui` → `^1.14.0`, `picker_image_cropper` → `^1.1.0`**
+
+- **No changes to the public API**: The package maintains full backward compatibility.
+- **Updated dependencies**:
+  - `material_ui`: `^1.12.0` → `^1.14.0` (picks up the latest fixes and improvements from the Material UI package).
+  - `picker_image_cropper`: `^1.0.0` → `^1.1.0` (picks up the latest fixes and improvements from the image picking and cropping package).
+- **Verification steps**:
+  - Run `flutter pub get` to update dependencies.
+  - Validate project health with `flutter analyze` and ensure all tests pass.
+
+---
 
 ## 1.1.0
 
