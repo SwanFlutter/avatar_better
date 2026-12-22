@@ -58,7 +58,7 @@ Add this to your package's `pubspec.yaml` file:
 
 ```yaml
 dependencies:
-  avatar_better: ^1.2.0
+  avatar_better: ^1.3.0
 ```
 
 Then run:

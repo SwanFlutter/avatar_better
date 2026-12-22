@@ -23,7 +23,7 @@ packages:
       path: ".."
       relative: true
     source: path
-    version: "1.1.0"
+    version: "1.2.0"
   boolean_selector:
     dependency: transitive
     description:
@@ -232,10 +232,10 @@ packages:
     dependency: transitive
     description:
       name: image_picker_master
-      sha256: "66ac04e9b23da60af577ba97bc7f0e9cdf184bab9c86de153a559bf7fcc5b255"
+      sha256: "7122437e1502dd659c54f1f7ecfdc53ccf476f3d0b73dc5f5e417ab1bdcbdcc5"
       url: "https://pub.dev"
     source: hosted
-    version: "1.0.0"
+    version: "1.1.0"
   intl:
     dependency: transitive
     description:
@@ -352,10 +352,10 @@ packages:
     dependency: transitive
     description:
       name: picker_image_cropper
-      sha256: "1128a73552173602764b4aaf7a7065d39d6f9310812511e094cc2570d276072e"
+      sha256: "9b396455b9a828fdd9eb0f894359a04b3d0d50d1c9f40cfd361d52f749d6a076"
       url: "https://pub.dev"
     source: hosted
-    version: "1.1.0"
+    version: "1.2.0"
   plugin_platform_interface:
     dependency: transitive
     description:

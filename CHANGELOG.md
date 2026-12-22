@@ -1,3 +1,11 @@
+## 1.3.0
+
+### **Dependency Update: `picker_image_cropper` → `^1.2.0`**
+
+  - `picker_image_cropper`: `^1.1.0` → `^1.2.0` (picks up the latest fixes and improvements from the image picking and cropping package).
+
+---
+
 ## 1.2.0
 
 ### **Dependency Update: `material_ui` → `^1.14.0`, `picker_image_cropper` → `^1.1.0`**
